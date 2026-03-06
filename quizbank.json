@@ -1,0 +1,27 @@
+[
+{
+"question":"Are You Marina?",
+"options":["yes","nah","maybe","lol"],
+"correct":2
+},
+{
+"question":"How many colors are in a rainbow?",
+"options":["5","6","7","8"],
+"correct":2
+},
+{
+"question":"Who wrote Harry Potter?",
+"options":["Tolkien","Rowling","Meyer","Dahl"],
+"correct":1
+},
+{
+"question":"What is the capital of Australia?",
+"options":["Sydney","Melbourne","Brisbane","Canberra"],
+"correct":3
+},
+{
+"question":"Which language did Guido van Rossum create?",
+"options":["Java","Python","Ruby","C++"],
+"correct":1
+}
+]
